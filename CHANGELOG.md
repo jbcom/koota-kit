@@ -1,5 +1,15 @@
 # Changelog
 
+## 0.14.5 (2026-11-30)
+
+<!-- Release notes generated using configuration in .github/release.yml at main -->
+
+## What's Changed
+* chore(deps): bump the non-major group with 2 updates by @dependabot[bot] in https://github.com/jbcom/koota-kit/pull/141
+
+
+**Full Changelog**: https://github.com/jbcom/koota-kit/compare/v0.14.4...v0.14.5
+
 ## 0.14.4 (2026-11-24)
 
 <!-- Release notes generated using configuration in .github/release.yml at main -->
